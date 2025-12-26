@@ -1,0 +1,19 @@
+# 排除 Keil 编译输出目录 
+oled/
+Listings/
+Objects/
+
+# 排除 MDK 临时文件
+*.o
+*.d
+*.crf
+*.lnp
+*.axf
+*.htm
+*.build_log.htm
+*.dep
+*.map
+*.lst
+*.bak
+*.uvgui.*
+*.uvguix.*
